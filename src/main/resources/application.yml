@@ -2,9 +2,9 @@ spring:
   application:
     name: start
   datasource:
-    url: jdbc:oracle:thin:@115.90.212.20:10000:XE
-    username: KYK03
-    password: KYK031234
+    url: jdbc:oracle:thin:@:XE
+    username: 
+    password: 
     driver-class-name: oracle.jdbc.driver.OracleDriver
   mvc:
     static-path-pattern: /uploads/**
